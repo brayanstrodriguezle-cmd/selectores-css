@@ -1,0 +1,95 @@
+/* ================================
+   Estilo base para todos los enlaces
+   Justificación: asegura consistencia en tamaño,
+   espaciado, colores y presentación.
+================================ */
+a {
+  display: block; /* Hace que cada enlace ocupe toda la fila */
+  padding: 15px;
+  color: #333;
+  text-decoration: none;
+  transition: all 0.3s ease; /* Transiciones suaves */
+  font-size: 18px;
+}
+
+/* ================================
+   Estilo al recibir foco (:focus)
+   Justificación: mejora la accesibilidad, destacando
+   el enlace cuando se navega con teclado o clic.
+================================ */
+a:focus {
+  outline: none;
+  background-color: #ffe699;
+  border: 2px solid #ff9800;
+}
+
+/* ================================
+   Resaltar el primer y último enlace
+   Justificación: destacan los extremos de la lista,
+   ayudando a identificar inicios y cierres de menú.
+================================ */
+li:first-child a {
+  background-color: #cce5ff;
+  font-weight: bold;
+}
+
+li:last-child a {
+  background-color: #d4edda;
+  font-weight: bold;
+}
+
+/* ================================
+   Efecto hover + pseudo-elemento ::after
+   Justificación: agrega un icono visual y cambio
+   de color al pasar el mouse, mejorando feedback.
+================================ */
+a:hover {
+  color: #ff5722;
+  transform: scale(1.05);
+}
+
+a:hover::after {
+  content: " 🔗"; /* Ícono extra */
+  font-size: 14px;
+  color: #ff9800;
+}
+
+/* ================================
+   Estilo primera letra (::first-letter)
+   Justificación: mejora estética y legibilidad,
+   resaltando el inicio de cada enlace.
+================================ */
+a::first-letter {
+  font-size: 22px;
+  font-weight: bold;
+  color: #3f51b5;
+}
+
+/* ================================
+   Estilos alternados con nth-child()
+   Justificación: mejora la legibilidad al dar
+   colores alternos estilo "zebra".
+================================ */
+li:nth-child(odd) a {
+  background-color: #f8f9fa; /* Gris claro */
+}
+
+li:nth-child(even) a {
+  background-color: #e3f2fd; /* Azul claro */
+}
+
+/* ================================
+   BONUS: Añadimos más colores para variedad
+   usando posiciones específicas
+================================ */
+li:nth-child(3) a {
+  background-color: #fce4ec; /* Rosa claro */
+}
+
+li:nth-child(4) a {
+  background-color: #e8f5e9; /* Verde claro */
+}
+
+li:nth-child(5) a {
+  background-color: #fff3e0; /* Naranja claro */
+}
